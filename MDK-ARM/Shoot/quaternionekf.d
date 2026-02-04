@@ -1,0 +1,17 @@
+shoot\quaternionekf.o: ..\User\IMU_ALL\QuaternionEKF.c
+shoot\quaternionekf.o: ..\User\IMU_ALL\QuaternionEKF.h
+shoot\quaternionekf.o: ..\User\IMU_ALL\kalman_filter.h
+shoot\quaternionekf.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+shoot\quaternionekf.o: ../Drivers/CMSIS/Include/core_cm4.h
+shoot\quaternionekf.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdint.h
+shoot\quaternionekf.o: ../Drivers/CMSIS/Include/cmsis_version.h
+shoot\quaternionekf.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+shoot\quaternionekf.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+shoot\quaternionekf.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+shoot\quaternionekf.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+shoot\quaternionekf.o: ../Middlewares/ST/ARM/DSP/Inc/arm_math.h
+shoot\quaternionekf.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\string.h
+shoot\quaternionekf.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\math.h
+shoot\quaternionekf.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\float.h
+shoot\quaternionekf.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\limits.h
+shoot\quaternionekf.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdlib.h
